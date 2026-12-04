@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Technical blog categories by Josh F. Visitacion: programming, databases, system development and IT." />
+  <meta name="theme-color" content="#050816" />
+  <title>Technical Blog | Josh F. Visitacion</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+  <script src="search-filter.js" defer></script>
+</head>
+<body data-page="blog">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="ambient" aria-hidden="true"><span></span><span></span><span></span></div>
+
+  <main id="main">
+    <header class="page-hero">
+      <div class="container">
+        <p class="eyebrow">Technical Blog</p>
+        <h1 class="section-title">Technical Knowledge Hub</h1>
+        <p class="lead">Technical articles from my PKS notes on IT security, cryptography, cloud computing and web application security. Each one opens its full entry in the PKS Publication.</p>
+      </div>
+    </header>
+
+    <section class="section container">
+      <div class="search-wrap"><i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i><input class="search-input" type="search" data-search placeholder="Search" aria-label="Search" /></div>
+      <div class="filter-bar" role="group" aria-label="Filter by category"><button type="button" class="chip-btn is-active" data-filter-chip="all" aria-pressed="true">All</button><button type="button" class="chip-btn" data-filter-chip="it" aria-pressed="false">Information Technology</button><button type="button" class="chip-btn" data-filter-chip="database" aria-pressed="false">Database Management</button></div>
+      <p class="placeholder" data-empty hidden>No articles match your search.</p>
+      <div class="page-grid-3"><article class="card glass hover-lift" data-searchable data-cat="it"><span class="blog-num">01</span><h3>Cybersecurity</h3><p>Career paths in IT security, how attackers gain a foothold, assets, vulnerabilities, threats, risk, the CIA Triad and MITRE ATT&amp;CK.</p><a class="btn btn-glass btn-sm" href="pks-publication.html#cybersecurity">Read entry <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a></article><article class="card glass hover-lift" data-searchable data-cat="it"><span class="blog-num">02</span><h3>Cryptography and Encryption</h3><p>Encryption, hash functions, symmetric and asymmetric ciphers, key exchange, TLS and X.509 certificates.</p><a class="btn btn-glass btn-sm" href="pks-publication.html#cryptography">Read entry <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a></article><article class="card glass hover-lift" data-searchable data-cat="it"><span class="blog-num">03</span><h3>Web Application Security</h3><p>How the web grew from ARPANET, the CIA goals, a ransomware case study, URL anatomy and the OWASP Top 10.</p><a class="btn btn-glass btn-sm" href="pks-publication.html#web-app-security">Read entry <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a></article><article class="card glass hover-lift" data-searchable data-cat="it database"><span class="blog-num">04</span><h3>Injection Vulnerabilities</h3><p>SQL injection (CWE-89) and OS command injection (CWE-78), their impact, and how to prevent them.</p><a class="btn btn-glass btn-sm" href="pks-publication.html#injection">Read entry <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a></article><article class="card glass hover-lift" data-searchable data-cat="it"><span class="blog-num">05</span><h3>Burp Suite and Practice Environments</h3><p>The core Burp Suite tools, its editions, and DVWA as a legal place to practise.</p><a class="btn btn-glass btn-sm" href="pks-publication.html#burp-suite">Read entry <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a></article><article class="card glass hover-lift" data-searchable data-cat="it"><span class="blog-num">06</span><h3>Cloud Computing</h3><p>Hypervisors, cloud storage and CDNs, deployment models, tenancy and Cloud Access Security Brokers.</p><a class="btn btn-glass btn-sm" href="pks-publication.html#cloud-computing">Read entry <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a></article></div>
+    </section>
+
+  </main>
+</body>
+</html>

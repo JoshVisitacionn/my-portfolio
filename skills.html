@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Skills and technical expertise of Josh F. Visitacion: programming languages, web and mobile development, databases, tools, design and version control." />
+  <meta name="theme-color" content="#050816" />
+  <title>Skills & Expertise | Josh F. Visitacion</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/devicon.min.css" />
+  <script src="script.js" defer></script>
+  <script src="search-filter.js" defer></script>
+</head>
+<body data-page="skills">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="ambient" aria-hidden="true"><span></span><span></span><span></span></div>
+
+  <main id="main">
+    <header class="page-hero">
+      <div class="container">
+        <p class="eyebrow">Skills &amp; Expertise</p>
+        <h1 class="section-title">Technologies I Use</h1>
+        <p class="lead">What I have learned and where I have applied it. Each technology carries an honest label instead of a score: no percentages, and no claim of expertise without a project or course behind it.</p>
+        <p class="status" id="skills-summary"></p>
+      </div>
+    </header>
+
+    <section class="section container" data-filter-scope aria-label="Skills explorer">
+      <div class="toolbar glass">
+        <div class="search-wrap">
+          <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+          <input class="search-input" type="search" data-search placeholder="Search skills, e.g. Flutter or database" aria-label="Search skills" autocomplete="off" />
+        </div>
+        <div class="filter-bar" id="skill-chips" role="group" aria-label="Filter skills by category"></div>
+      </div>
+
+      <div class="skills-meta">
+        <ul class="legend" id="skill-legend" aria-label="What the labels mean"></ul>
+        <p class="status" data-count data-count-label="skills" aria-live="polite"></p>
+      </div>
+
+      <div class="connect-panel glass" id="project-connect" data-reveal>
+        <div class="connect-head">
+          <span class="icon-badge"><i class="fa-solid fa-link" aria-hidden="true"></i></span>
+          <div>
+            <h2>Project &amp; skill connections</h2>
+            <p>Pick a project to see which skills it actually used.</p>
+          </div>
+          <button type="button" class="btn btn-glass btn-sm" id="project-connect-clear">Clear</button>
+        </div>
+        <div class="filter-bar" id="project-connect-chips" role="group" aria-label="Highlight skills by project"></div>
+        <div class="connect-result" id="project-connect-result" aria-live="polite"></div>
+      </div>
+
+      <div class="skills-stack" id="skills-root"></div>
+      <p class="placeholder" data-empty hidden>No skills match your search. Try a different word or choose “All”.</p>
+      <p class="hint">Click any card for more detail. To change a label or add a technology, edit the SKILLS list in script.js.</p>
+    </section>
+
+    <section class="section container">
+      <h2 class="section-title">Currently Learning</h2>
+      <ul class="goal-list">
+        <li><i class="fa-solid fa-cloud-arrow-up" aria-hidden="true"></i><span>Cloud deployment</span></li>
+        <li><i class="fa-solid fa-shield-halved" aria-hidden="true"></i><span>Cybersecurity</span></li>
+        <li><i class="fa-solid fa-vial-circle-check" aria-hidden="true"></i><span>Software testing</span></li>
+        <li><i class="fa-solid fa-plug" aria-hidden="true"></i><span>API integration</span></li>
+      </ul>
+    </section>
+
+    <section class="section container">
+      <div class="cta-panel glass" data-reveal>
+        <div>
+          <h2>See the skills in action</h2>
+          <p>Projects show where these technologies were applied; certifications show what I have studied.</p>
+        </div>
+        <div class="cta-actions">
+          <a class="btn btn-primary" href="projects.html">View Projects <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+          <a class="btn btn-glass" href="education.html#certifications">View Certifications</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+</body>
+</html>

@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="The PKS Publication by Josh F. Visitacion: an organized, searchable collection of IT knowledge entries." />
+  <meta name="theme-color" content="#050816" />
+  <title>PKS Publication | Josh F. Visitacion</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+  <script src="search-filter.js" defer></script>
+</head>
+<body data-page="publication">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="ambient" aria-hidden="true"><span></span><span></span><span></span></div>
+
+  <main id="main">
+    <header class="page-hero">
+      <div class="container">
+        <p class="eyebrow">Publication</p>
+        <h1 class="section-title">PKS Publication</h1>
+        <p class="lead">A structured publication of academic works, technical studies, system documentation and programming notes.</p>
+      </div>
+    </header>
+
+    <section class="section container">
+      <div class="pks glass glass-strong">
+        <div class="pks-cover-wrap">
+          <div class="pks-cover" role="img" aria-label="PKS publication cover">
+            <span class="pks-cover-mark">PKS</span><span class="pks-cover-title">Publication</span>
+          </div>
+        </div>
+        <div class="pks-body">
+          <p class="lead">My academic and technical journey is documented through a structured publication of academic works, technical studies, system documentation, and programming-related outputs, reflecting my learning in Information Technology.</p>
+          <dl class="pks-details">
+            <div><dt>Author</dt><dd>Josh F. Visitacion</dd></div>
+            <div><dt>Institution</dt><dd>New Era University</dd></div>
+            <div><dt>Categories</dt><dd>4</dd></div>
+          </dl>
+          <p class="status">Entries built from my midterm notes are complete. Entries marked Draft are general overviews still to be reviewed. Scroll through the entries below, or use search and the category filters to jump to a topic.</p>
+        </div>
+      </div>
+    </section>
+    <section class="section container" id="entries">
+      <h2 class="section-title">Table of Contents</h2>
+      <div class="pks-layout"><aside class="pks-guide glass" aria-label="Publication guide"><p class="pks-guide-title">Guide</p><h4>Programming & Development</h4><ul><li><a href="#variables" data-target="variables">Variables</a></li><li><a href="#control-flow" data-target="control-flow">Control Flow</a></li><li><a href="#functions" data-target="functions">Functions</a></li><li><a href="#object-oriented-programming" data-target="object-oriented-programming">Object-Oriented Programming</a></li><li><a href="#debugging" data-target="debugging">Debugging</a></li></ul><h4>Database Management</h4><ul><li><a href="#relational-concepts" data-target="relational-concepts">Relational Concepts</a></li><li><a href="#sql-queries" data-target="sql-queries">SQL Queries</a></li><li><a href="#keys-and-relationships" data-target="keys-and-relationships">Keys and Relationships</a></li><li><a href="#crud-operations" data-target="crud-operations">CRUD Operations</a></li></ul><h4>System Development</h4><ul><li><a href="#requirements-analysis" data-target="requirements-analysis">Requirements Analysis</a></li><li><a href="#system-design" data-target="system-design">System Design</a></li><li><a href="#frontend-and-backend-development" data-target="frontend-and-backend-development">Frontend and Backend Development</a></li><li><a href="#software-testing" data-target="software-testing">Software Testing</a></li></ul><h4>Information Technology</h4><ul><li><a href="#operating-systems" data-target="operating-systems">Operating Systems</a></li><li><a href="#networking" data-target="networking">Networking</a></li><li><a href="#cybersecurity" data-target="cybersecurity">Cybersecurity</a></li><li><a href="#cloud-computing" data-target="cloud-computing">Cloud Computing</a></li><li><a href="#cryptography" data-target="cryptography">Cryptography and Encryption</a></li><li><a href="#web-app-security" data-target="web-app-security">Web Application Security</a></li><li><a href="#injection" data-target="injection">Injection Vulnerabilities</a></li><li><a href="#burp-suite" data-target="burp-suite">Burp Suite and Practice Environments</a></li><li><a href="#emerging-technologies" data-target="emerging-technologies">Emerging Technologies</a></li><li><a href="#term-index" data-target="term-index">Mapped Term Index</a></li></ul></aside><div class="pks-main"><div class="search-wrap"><i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i><input class="search-input" type="search" data-search placeholder="Search" aria-label="Search" /></div>
+      <div class="filter-bar" role="group" aria-label="Filter by category"><button type="button" class="chip-btn is-active" data-filter-chip="all" aria-pressed="true">All</button><button type="button" class="chip-btn" data-filter-chip="programming" aria-pressed="false">Programming &amp; Development</button><button type="button" class="chip-btn" data-filter-chip="database" aria-pressed="false">Database Management</button><button type="button" class="chip-btn" data-filter-chip="system" aria-pressed="false">System Development</button><button type="button" class="chip-btn" data-filter-chip="it" aria-pressed="false">Information Technology</button></div>
+      <p class="placeholder" data-empty hidden>No entries match your search.</p>
+      <div class="entry-list"><article class="entry glass" id="variables" data-searchable data-cat="programming"><h3 class="entry-title">Variables</h3><div class="note"><p class="status">Draft overview written to fill this entry. Review and replace it with your own notes before publishing.</p><p>A variable is a named place that stores a value, such as a number, a piece of text or a true or false flag. Declaring a variable gives it a name, and assigning a value gives it content. Descriptive names make code easier to read and debug.</p></div></article><article class="entry glass" id="control-flow" data-searchable data-cat="programming"><h3 class="entry-title">Control Flow</h3><div class="note"><p class="status">Draft overview written to fill this entry. Review and replace it with your own notes before publishing.</p><p>Control flow determines the order in which instructions run. Conditionals such as <code>if</code> and <code>else</code> choose between paths, and loops such as <code>for</code> and <code>while</code> repeat a block while a condition holds. Clear conditions and loop exits prevent unexpected branches and infinite loops.</p></div></article><article class="entry glass" id="functions" data-searchable data-cat="programming"><h3 class="entry-title">Functions</h3><div class="note"><p class="status">Draft overview written to fill this entry. Review and replace it with your own notes before publishing.</p><p>A function is a named, reusable block of code that takes inputs (parameters), performs one task and can return a result. Functions reduce repetition, make programs easier to test, and give each part of a program a single clear job.</p></div></article><article class="entry glass" id="object-oriented-programming" data-searchable data-cat="programming"><h3 class="entry-title">Object-Oriented Programming</h3><div class="note"><p class="status">Draft overview written to fill this entry. Review and replace it with your own notes before publishing.</p><p>Object-oriented programming organises code around objects that combine data (attributes) with behaviour (methods). Its core ideas are encapsulation (hiding internal details), inheritance (reusing a class in a subclass), polymorphism (treating different objects through a shared interface) and abstraction (exposing only what is needed).</p></div></article><article class="entry glass" id="debugging" data-searchable data-cat="programming"><h3 class="entry-title">Debugging</h3><div class="note"><p class="status">Draft overview written to fill this entry. Review and replace it with your own notes before publishing.</p><p>Debugging is the process of finding and fixing defects. A common approach is to reproduce the problem, read the error message, narrow down where behaviour departs from what is expected, then test a fix. Breakpoints, step-through execution, logging and print statements help with this.</p></div></article><article class="entry glass" id="relational-concepts" data-searchable data-cat="database"><h3 class="entry-title">Relational Concepts</h3><div class="note"><p class="status">Draft overview written to fill this entry. Review and replace it with your own notes before publishing.</p><p>A relational database stores data in tables made of rows (records) and columns (attributes). Each table represents one kind of entity, and tables are linked through keys. Normalisation organises tables to reduce duplicated data.</p></div></article><article class="entry glass" id="sql-queries" data-searchable data-cat="database"><h3 class="entry-title">SQL Queries</h3><div class="note"><p class="status">Draft overview written to fill this entry. Review and replace it with your own notes before publishing.</p><p>SQL (Structured Query Language) is used to query and manage relational databases. The core statements are <code>SELECT</code> (retrieve), <code>INSERT</code> (add), <code>UPDATE</code> (change) and <code>DELETE</code> (remove). <code>WHERE</code> filters rows, <code>JOIN</code> combines related tables and <code>ORDER BY</code> sorts results.</p></div></article><article class="entry glass" id="keys-and-relationships" data-searchable data-cat="database"><h3 class="entry-title">Keys and Relationships</h3><div class="note"><p class="status">Draft overview written to fill this entry. Review and replace it with your own notes before publishing.</p><p>A primary key uniquely identifies each row in a table. A foreign key is a column that references the primary key of another table, creating a relationship. Relationships are usually one-to-one, one-to-many or many-to-many, and many-to-many relationships are often resolved with a junction table.</p></div></article><article class="entry glass" id="crud-operations" data-searchable data-cat="database"><h3 class="entry-title">CRUD Operations</h3><div class="note"><p class="status">Draft overview written to fill this entry. Review and replace it with your own notes before publishing.</p><p>CRUD stands for Create, Read, Update and Delete, the four basic operations on stored data. In SQL these map to <code>INSERT</code>, <code>SELECT</code>, <code>UPDATE</code> and <code>DELETE</code>, and most applications expose the same operations through their interfaces and APIs.</p></div></article><article class="entry glass" id="requirements-analysis" data-searchable data-cat="system"><h3 class="entry-title">Requirements Analysis</h3><div class="note"><p class="status">Draft overview written to fill this entry. Review and replace it with your own notes before publishing.</p><p>Requirements analysis identifies what a system must do before it is built. Functional requirements describe features and behaviour, while non-functional requirements cover qualities such as performance, security and usability. Requirements are gathered from stakeholders and documented so they can be checked later.</p></div></article><article class="entry glass" id="system-design" data-searchable data-cat="system"><h3 class="entry-title">System Design</h3><div class="note"><p class="status">Draft overview written to fill this entry. Review and replace it with your own notes before publishing.</p><p>System design turns requirements into a plan for the structure of a system. It covers the main components, how they communicate, the data model and the flow of the user interface. Use case, context, data flow and entity-relationship diagrams are common tools.</p></div></article><article class="entry glass" id="frontend-and-backend-development" data-searchable data-cat="system"><h3 class="entry-title">Frontend and Backend Development</h3><div class="note"><p class="status">Draft overview written to fill this entry. Review and replace it with your own notes before publishing.</p><p>The frontend is the part of an application that users see and interact with, built with HTML, CSS and JavaScript or a framework. The backend handles business logic, data storage and security on the server, and the two usually communicate through an API over HTTP.</p></div></article><article class="entry glass" id="software-testing" data-searchable data-cat="system"><h3 class="entry-title">Software Testing</h3><div class="note"><p class="status">Draft overview written to fill this entry. Review and replace it with your own notes before publishing.</p><p>Software testing checks that a system behaves as required. Unit tests check individual functions, integration tests check how parts work together, and system or acceptance tests check the whole application against its requirements. Testing catches defects early and makes changes safer.</p></div></article><article class="entry glass" id="operating-systems" data-searchable data-cat="it"><h3 class="entry-title">Operating Systems</h3><div class="note"><p class="status">Draft overview written to fill this entry. Review and replace it with your own notes before publishing.</p><p>An operating system manages a computer's hardware and resources and provides the environment where applications run. Its main jobs are process, memory, file and device management, along with user access control. Windows, macOS, Linux and Android are common examples.</p></div></article><article class="entry glass" id="networking" data-searchable data-cat="it"><h3 class="entry-title">Networking</h3><div class="note"><p class="status">Draft overview written to fill this entry. Review and replace it with your own notes before publishing.</p><p>Networking connects devices so they can exchange data. Networks are built from layers of protocols, and the TCP/IP model is the common reference. Key concepts include IP addresses, DNS for resolving names, ports, and the difference between TCP (reliable delivery) and UDP (faster, with no delivery guarantee).</p></div></article><article class="entry glass" id="cybersecurity" data-searchable data-cat="it"><h3 class="entry-title">Cybersecurity</h3><div class="note"><h4>Career opportunities in IT security</h4>
+<ul>
+<li><strong>Cybersecurity</strong> — Protecting computer systems, networks, and sensitive data from theft, damage, or unauthorized access.</li>
+<li><strong>Red Team</strong> — Offensive security; simulates cyberattacks to find weaknesses.</li>
+<li><strong>Blue Team</strong> — Defensive security; monitors and protects systems from attacks.</li>
+<li><strong>Growing Demand</strong> — High demand for cybersecurity professionals.</li>
+<li><strong>Security Operations Center (SOC)</strong> — Monitors, detects, analyzes, and responds to cyber threats.</li>
+<li><strong>Vulnerability Scanning</strong> — Systematic review of security weaknesses.</li>
+<li><strong>Penetration Testing</strong> — Simulated cyberattack used to identify and verify exploitable vulnerabilities.</li>
+<li><strong>Penetration Testing Life Cycle</strong> — Process used to plan, test, analyze, and report security weaknesses.</li>
+</ul>
+<h4>How attackers gain a foothold</h4>
+<ul>
+<li>Phishing</li>
+<li>Drive-by Compromise</li>
+<li>Malvertising</li>
+<li>SEO Poisoning</li>
+<li>Infostealer Malware</li>
+<li>Malware-as-a-Service (MaaS)</li>
+</ul>
+<h4>Security models and threat frameworks</h4>
+<h5>Assets — the “what”</h5>
+<p>Anything valuable that needs protection.</p>
+<ul>
+<li><strong>Tangible assets</strong> — Servers, laptops, networking equipment, buildings.</li>
+<li><strong>Intangible assets</strong> — Customer data, intellectual property, reputation.</li>
+</ul>
+<h5>Vulnerabilities — the “weakness”</h5>
+<p>A weakness that can be exploited.</p>
+<ul>
+<li><strong>Technical vulnerabilities</strong> — Unpatched software, misconfigured firewalls, zero-day bugs.</li>
+<li><strong>Human vulnerabilities</strong> — Weak passwords, untrained employees, social engineering.</li>
+</ul>
+<h5>Threats — the “danger”</h5>
+<p>Something that can negatively affect an asset.</p>
+<ul>
+<li><strong>Intentional threats</strong> — Hackers, cybercriminals, ransomware groups.</li>
+<li><strong>Accidental and natural threats</strong> — Human errors, power outages, hardware failure, natural disasters.</li>
+</ul>
+<h5>Risk — the “calculation”</h5>
+<p><strong>Risk = Threat × Vulnerability × Impact</strong></p>
+<h4>CIA Triad security framework</h4>
+<ul>
+<li><strong>Confidentiality</strong> — Data is accessible only to authorized users. Related controls in the notes: IAM, MFA, least privilege, encryption.</li>
+<li><strong>Integrity</strong> — Ensures data remains accurate and unchanged. Related controls: hashing, digital signatures, file integrity monitoring.</li>
+<li><strong>Availability</strong> — Ensures systems and data are accessible when needed. Related controls: backups, disaster recovery, load balancing, DDoS protection.</li>
+</ul>
+<h4>Threat framework</h4>
+<p>A structured method for understanding and managing cyber threats:</p>
+<ul>
+<li>Analyze</li>
+<li>Categorize</li>
+<li>Mitigate</li>
+</ul>
+<h4>MITRE ATT&amp;CK® Framework</h4>
+<ul>
+<li>Knowledge base of real-world attacker behavior.</li>
+<li><strong>Tactics = Why</strong></li>
+<li><strong>Techniques = How</strong></li>
+<li>Uses in the notes: adversary emulation, SOC alert mapping, and gap analysis.</li>
+</ul>
+<h4>Related terms</h4>
+<ul>
+<li><a href="#cryptography">Cryptography and Encryption</a> — encryption supports confidentiality; hashes relate to integrity.</li>
+<li><a href="#web-app-security">Web Application Security</a> — includes the CIA goals and a case study.</li>
+<li><a href="#injection">Injection Vulnerabilities</a> — examples of weaknesses that can be exploited.</li>
+</ul></div></article><article class="entry glass" id="cloud-computing" data-searchable data-cat="it"><h3 class="entry-title">Cloud Computing</h3><div class="note"><h4>Hypervisors: two distinct versions</h4>
+<ul>
+<li><strong>Type 1: Native (bare-metal)</strong> — Runs directly on hardware; used mainly in servers/data centers.</li>
+<li><strong>Type 2: Hosted</strong> — Runs on top of an existing operating system.</li>
+</ul>
+<h4>Cloud storage</h4>
+<p>Stores files on cloud-based servers. Files can be accessed through websites or apps.</p>
+<h5>Cloud storage applications</h5>
+<ul>
+<li><strong>File synchronization</strong> — Synchronizes files between multiple devices.</li>
+<li><strong>Content Delivery Network (CDN)</strong> — Uses servers around the world; delivers content from a nearby server; reduces delay/download time.</li>
+</ul>
+<h4>Cloud deployment models</h4>
+<ul>
+<li><strong>Public cloud</strong> — Resources available over the internet; usually cheaper; shared infrastructure.</li>
+<li><strong>Private cloud</strong> — Internal cloud environment managed by the organization.</li>
+<li><strong>Hybrid cloud</strong> — Combination of public and private cloud.</li>
+<li><strong>Community cloud</strong> — Shared by organizations with common needs.</li>
+</ul>
+<h4>Tenancy</h4>
+<ul>
+<li><strong>Single tenancy</strong> — Resources dedicated to one customer.</li>
+<li><strong>Multitenancy</strong> — Multiple customers share resources.</li>
+</ul>
+<h4>Cloud Access Security Broker (CASB)</h4>
+<p>A security layer between users and cloud services.</p>
+<p>Benefits listed in the notes:</p>
+<ul>
+<li>Single sign-on</li>
+<li>Access control</li>
+<li>Authorization</li>
+<li>Malware scanning</li>
+<li>Monitor user activity</li>
+<li>Monitor resource activity</li>
+<li>Reduce data theft</li>
+</ul>
+<h4>Related terms</h4>
+<ul>
+<li><a href="#cybersecurity">IT Security Foundations</a> — threats, risk, and security controls.</li>
+<li><a href="#web-app-security">Web Application Security</a> — modern web applications may use cloud infrastructure.</li>
+</ul></div></article><article class="entry glass" id="cryptography" data-searchable data-cat="it"><h3 class="entry-title">Cryptography and Encryption</h3><div class="note"><h4>Principles of cryptography</h4>
+<ul>
+<li><strong>Encryption</strong> — Converts readable data into unreadable ciphertext.</li>
+<li><strong>Authentication</strong> — Verifies the identity of a user or system.</li>
+<li><strong>Integrity</strong> — Ensures data is not changed.</li>
+<li><strong>Non-repudiation</strong> — Prevents someone from denying an action or message.</li>
+</ul>
+<h4>Hash functions</h4>
+<ul>
+<li><strong>Input data</strong> — Original data.</li>
+<li><strong>One-way algorithm</strong> — Converts input into a hash.</li>
+<li><strong>Unique digest</strong> — Fixed-size hash output.</li>
+<li>Example: <strong>SHA-256</strong>.</li>
+</ul>
+<h4>Ciphers</h4>
+<h5>Symmetric encryption</h5>
+<ul>
+<li>Uses <strong>one shared secret key</strong>.</li>
+<li>Fast and efficient.</li>
+<li>Example: <strong>AES</strong>.</li>
+</ul>
+<h5>Asymmetric encryption</h5>
+<p>Uses two keys:</p>
+<ul>
+<li><strong>Public key</strong></li>
+<li><strong>Private key</strong></li>
+</ul>
+<p>Examples in the notes: <strong>RSA, DSA, ECDSA</strong>.</p>
+<h4>Key exchange algorithms</h4>
+<ul>
+<li><strong>Diffie-Hellman</strong> — Allows two parties to create a shared secret key securely.</li>
+</ul>
+<h4>Asymmetric cryptographic algorithms</h4>
+<ul>
+<li><strong>RSA</strong> — Asymmetric encryption; supports encryption and digital signatures; common key sizes listed: 2048/4096 bits.</li>
+<li><strong>DSA</strong> — Used for digital signatures.</li>
+<li><strong>ECDSA</strong> — Elliptic-curve based digital signatures; uses smaller keys.</li>
+</ul>
+<h4>Symmetric cryptographic algorithms</h4>
+<ul>
+<li><strong>DES</strong> — Older encryption standard; 56-bit key; vulnerable to brute-force attacks.</li>
+<li><strong>3DES</strong> — Applies DES three times; legacy encryption.</li>
+<li><strong>IDEA</strong> — Symmetric block cipher; uses a 128-bit key.</li>
+<li><strong>AES</strong> — Modern standard for symmetric encryption; 128, 192, or 256-bit keys; widely used.</li>
+<li><strong>RC</strong> — Family of encryption algorithms; RC4 is deprecated.</li>
+</ul>
+<h4>Transport encryption and end-to-end encryption</h4>
+<ul>
+<li><strong>Transport encryption</strong> — Encrypts data between the device and server. Common example: HTTPS/TLS. The server can decrypt the data.</li>
+<li><strong>End-to-end encryption</strong> — Encrypts data from the sender to the final recipient. Third parties cannot normally read the encrypted content. Examples: Signal, PGP.</li>
+</ul>
+<h4>Certificate authorities and trusted root CAs</h4>
+<ul>
+<li><strong>Certificate Authority (CA)</strong> — Issues digital certificates.</li>
+<li><strong>Digital certificate</strong> — Verifies identity and provides a public key.</li>
+<li><strong>Trusted Root CA</strong> — Trusted authority used by browsers and operating systems.</li>
+</ul>
+<h4>Digital certificates</h4>
+<ul>
+<li><strong>X.509 certificate</strong> — Standard format for digital certificates. Contains identity, public key, validity, and CA signature.</li>
+</ul>
+<h5>Requesting an X.509 certificate for websites</h5>
+<ol>
+<li>Have correct website information.</li>
+<li>Choose SSL certificate.</li>
+<li>Choose Certificate Authority.</li>
+<li>Generate CSR.</li>
+<li>Submit CSR.</li>
+<li>Complete validation.</li>
+<li>Install certificate.</li>
+</ol>
+<h4>Related terms</h4>
+<ul>
+<li><a href="#cybersecurity">IT Security Foundations</a> — CIA Triad, confidentiality, integrity, least privilege.</li>
+<li><a href="#web-app-security">Web Application Security</a> — HTTPS/TLS appears in modern web technology and URL protocols.</li>
+</ul></div></article><article class="entry glass" id="web-app-security" data-searchable data-cat="it"><h3 class="entry-title">Web Application Security</h3><div class="note"><h4>ARPANET: the foundation of the internet</h4>
+<ul>
+<li>Early computer network.</li>
+<li>Established in <strong>1969</strong>.</li>
+<li>Used <strong>packet switching</strong>.</li>
+<li>Foundation for the modern internet.</li>
+</ul>
+<h4>The old web: dawn of the World Wide Web</h4>
+<ul>
+<li><strong>Tim Berners-Lee</strong></li>
+<li>World Wide Web developed in <strong>1989</strong>.</li>
+<li>First web page published in <strong>1991</strong>.</li>
+<li>Early web used mostly static HTML.</li>
+</ul>
+<h4>Modern web</h4>
+<p>Interactive and dynamic. Technologies listed in the notes:</p>
+<ul>
+<li>HTML5</li>
+<li>CSS3</li>
+<li>JavaScript</li>
+<li>HTTPS</li>
+<li>HTTP/2</li>
+<li>HTTP/3</li>
+<li>Cloud infrastructure</li>
+</ul>
+<h4>Why security matters</h4>
+<ul>
+<li><strong>Confidentiality</strong> — Protects information from unauthorized access.</li>
+<li><strong>Integrity</strong> — Ensures information is not changed.</li>
+<li><strong>Availability</strong> — Ensures systems remain accessible.</li>
+</ul>
+<h4>Case study: Change Healthcare ransomware attack</h4>
+<ul>
+<li>Attack occurred in <strong>2024</strong>.</li>
+<li>Attackers used compromised credentials.</li>
+<li>Lack of <strong>MFA</strong> on a Citrix server was a major vulnerability.</li>
+<li>Attack involved <strong>ransomware</strong> and data exfiltration.</li>
+</ul>
+<h5>Proactive security measures</h5>
+<ul>
+<li>MFA</li>
+<li>Security awareness training</li>
+<li>Vulnerability assessments</li>
+<li>Penetration testing</li>
+<li>Security patches</li>
+<li>Network segmentation</li>
+<li>Incident response plan</li>
+</ul>
+<p>Reference included in the notes: <a href="https://www.unitedhealthgroup.com/ns/health-data-breach.html" target="_blank" rel="noopener noreferrer">UnitedHealth Group health data breach page</a>.</p>
+<h4>Anatomy of the web: URL</h4>
+<p><strong>URL = Uniform Resource Locator</strong></p>
+<ul>
+<li><strong>Protocol (scheme)</strong> — HTTP, HTTPS, FTP, mailto.</li>
+<li><strong>Hostname (domain name)</strong> — Subdomain, domain name, TLD.</li>
+<li><strong>Path</strong> — Identifies the specific resource.</li>
+<li><strong>Optional port</strong> — HTTP = 80; HTTPS = 443.</li>
+<li><strong>Optional query parameters</strong> — Start with <code>?</code>; send additional information to the server.</li>
+<li><strong>Optional fragment (anchor)</strong> — Starts with <code>#</code>; points to a specific section of a webpage.</li>
+</ul>
+<h4>Challenges of modern web applications</h4>
+<ul>
+<li><strong>The human factor</strong> — Lack of security awareness; conflict between usability and security; users may not understand security risks.</li>
+<li><strong>The tangled architecture</strong> — Security is shared between client and server; JavaScript makes web applications more complex; modern applications have many interconnected components.</li>
+</ul>
+<h4>Open Web Application Security Project (OWASP)</h4>
+<ul>
+<li>Provides web application security resources.</li>
+<li><strong>OWASP Top 10</strong> — Major web application security risks.</li>
+<li>Used as a security benchmark and starting point.</li>
+</ul>
+<p>Other reference included in the notes: <a href="https://oldweb.today/" target="_blank" rel="noopener noreferrer">Oldweb.today</a>.</p>
+<h4>Related terms</h4>
+<ul>
+<li><a href="#cybersecurity">IT Security Foundations</a> — CIA Triad, MFA, threats, and risk.</li>
+<li><a href="#cryptography">Cryptography and Encryption</a> — HTTPS/TLS and certificates.</li>
+<li><a href="#burp-suite">Burp Suite and Practice Environments</a> — web security testing toolkit.</li>
+<li><a href="#injection">Injection Vulnerabilities</a> — SQL and OS command injection.</li>
+</ul></div></article><article class="entry glass" id="injection" data-searchable data-cat="it database"><h3 class="entry-title">Injection Vulnerabilities</h3><div class="note"><p>This page maps two vulnerability topics from the supplied notes: CWE-89 SQL injection and CWE-78 OS command injection.</p>
+<h4>CWE-89: SQL Injection</h4>
+<h5>What is SQL?</h5>
+<p><strong>SQL = Structured Query Language.</strong> It is used to interact with relational databases.</p>
+<h5>Main SQL commands</h5>
+<ul>
+<li><strong>SELECT</strong> — Retrieve data.</li>
+<li><strong>INSERT</strong> — Add data.</li>
+<li><strong>UPDATE</strong> — Change data.</li>
+<li><strong>DELETE</strong> — Remove data.</li>
+</ul>
+<h5>Meaning of injection</h5>
+<p>Adding malicious instructions to legitimate input. The system may execute the attacker's SQL commands.</p>
+<p><strong>SQL Injection (SQLi)</strong> — An attack where malicious SQL is inserted through user input. <strong>CWE-89 = SQL Injection.</strong></p>
+<h5>Core vulnerability</h5>
+<ul>
+<li>The application directly combines user input with SQL queries.</li>
+<li>User input is not properly validated or parameterized.</li>
+</ul>
+<h5>Login bypass</h5>
+<ul>
+<li>Attacker provides specially crafted input.</li>
+<li>This can manipulate the login query.</li>
+<li>It may result in unauthorized access.</li>
+</ul>
+<h5>Potential impact</h5>
+<ul>
+<li>Data breach</li>
+<li>Data loss</li>
+<li>Data corruption</li>
+<li>Unauthorized access</li>
+<li>Denial of service</li>
+<li>System compromise</li>
+</ul>
+<h5>Mitigation strategies</h5>
+<ol>
+<li><strong>Prepared statements (parameterized queries)</strong> — Listed as the strongest/main defense; separates SQL code from user input and treats user input as data.</li>
+<li><strong>Input validation</strong> — Check type, length, format, and allowed characters.</li>
+<li><strong>Stored procedures</strong> — Can improve security when safely implemented; avoid unsafe dynamic SQL.</li>
+<li><strong>Escaping user-supplied input</strong> — Escapes special characters; less reliable than prepared statements.</li>
+<li><strong>Principle of least privilege</strong> — Give database accounts only the permissions they need.</li>
+</ol>
+<h4>CWE-78: OS Command Injection</h4>
+<h5>Definition</h5>
+<ul>
+<li><strong>OS Command Injection</strong> — An attack that allows an attacker to execute unauthorized operating system commands through a vulnerable application.</li>
+<li><strong>CWE-78</strong> — Improper neutralization of special elements used in an OS command.</li>
+</ul>
+<h5>Why it is dangerous</h5>
+<ul>
+<li>Executes arbitrary OS commands.</li>
+<li>Can compromise web applications and servers.</li>
+<li>May expose, modify, or delete files.</li>
+<li>Can lead to system compromise.</li>
+<li>May cause greater damage when the application has elevated privileges.</li>
+<li>Violates the Principle of Least Privilege.</li>
+</ul>
+<h5>How it works: external input and special characters</h5>
+<ul>
+<li><strong>External input</strong> — Data provided by users or other untrusted sources.</li>
+<li><strong>Command separators</strong> — Characters that may separate commands in a shell.</li>
+<li>Examples listed: <code>;</code>, <code>&amp;</code>, <code>&amp;&amp;</code>, <code>|</code>, <code>||</code>.</li>
+<li>If not properly handled, these characters may allow additional commands to execute.</li>
+</ul>
+<h5>OS command injection subtypes</h5>
+<ul>
+<li><strong>Injecting arguments</strong> — The application runs a fixed program but accepts user input as an argument. Attackers may manipulate the argument if a shell interprets the input. Example program in the notes: <code>nslookup</code>.</li>
+<li><strong>Injecting the command name or path</strong> — External input determines which program or command runs. Attackers may control the executed program if input is not restricted. Examples listed: <code>exec()</code> and unsafe <code>os.system()</code>.</li>
+</ul>
+<h5>Examples described in the notes</h5>
+<ol>
+<li><strong>Argument injection</strong> — A web application uses <code>ping</code> to check a network host; improper hostname handling may allow additional commands.</li>
+<li><strong>Command injection through environment variables</strong> — An attacker controls <code>APP_HOME</code>, which an application uses to locate a script, potentially causing a malicious script to execute.</li>
+<li><strong>Direct user input to <code>os.system()</code></strong> — User input is passed directly to a command-execution function; the operating system may interpret malicious input as commands.</li>
+<li><strong>Listing a user's home directory</strong> — Improper username or path handling may cause command injection.</li>
+<li><strong>DNS lookup</strong> — Improper handling of a user-supplied domain name may allow unintended command execution.</li>
+</ol>
+<h5>Mitigation strategies</h5>
+<p><strong>Primary mitigations listed</strong></p>
+<ol>
+<li><strong>Output encoding, escaping, and quoting</strong> — Properly quote arguments, escape special characters when necessary, and use strict allowlists for accepted characters.</li>
+<li><strong>Parameterization</strong> — Separates data from commands and prevents user input from being interpreted as executable code when correctly implemented.</li>
+<li><strong>Use safe functions</strong> — Prefer APIs that execute programs without invoking a shell; pass arguments as an array instead of building one command string. Examples listed: <code>execve()</code>, Java <code>Runtime.exec()</code> without a shell, and Windows <code>CreateProcess()</code>.</li>
+<li><strong>Pass arguments via file/standard input</strong> — Use files or standard input when supported by the target program.</li>
+</ol>
+<p><strong>Defense-in-depth mitigations</strong></p>
+<ul>
+<li><strong>Input validation</strong> — Validate type, length, range, and format; use an allowlist; do not rely only on denylists.</li>
+<li><strong>Attack surface reduction</strong> — Minimize externally controlled input used in commands; keep sensitive information on the server.</li>
+<li><strong>Vetted libraries/frameworks</strong> — Use trusted libraries designed for safe command execution.</li>
+<li><strong>Enforcement by conversion</strong> — Convert accepted identifiers, such as numeric IDs, into approved objects or file paths; reject invalid input.</li>
+</ul>
+<h4>Related terms</h4>
+<ul>
+<li><a href="#cybersecurity">IT Security Foundations</a> — vulnerabilities, risk, and least privilege.</li>
+<li><a href="#web-app-security">Web Application Security</a> — web application context and OWASP.</li>
+<li><a href="#burp-suite">Burp Suite and Practice Environments</a> — testing tools and practice environment.</li>
+</ul></div></article><article class="entry glass" id="burp-suite" data-searchable data-cat="it"><h3 class="entry-title">Burp Suite and Practice Environments</h3><div class="note"><h4>What is Burp Suite?</h4>
+<p>A web security testing platform used by security professionals and bug bounty hunters. It helps identify web application vulnerabilities.</p>
+<h4>Core Burp Suite components</h4>
+<ul>
+<li><strong>Proxy</strong> — Intercepts HTTP/HTTPS traffic; allows requests and responses to be viewed or modified.</li>
+<li><strong>Repeater</strong> — Modifies and resends HTTP requests.</li>
+<li><strong>Intruder</strong> — Automates customized attacks and payload testing.</li>
+<li><strong>Scanner</strong> — Automatically finds security vulnerabilities.</li>
+<li><strong>Sequencer</strong> — Tests randomness of session tokens.</li>
+</ul>
+<h4>Editions</h4>
+<ul>
+<li><strong>Community Edition</strong> — Free.</li>
+<li><strong>Professional Edition</strong> — Paid.</li>
+</ul>
+<h4>Tool details</h4>
+<ul>
+<li><strong>Proxy: web traffic middleman</strong> — Sits between browser and server, captures requests and responses, and allows traffic to be inspected and modified.</li>
+<li><strong>Repeater: manual HTTP request manipulation</strong> — Modify and resend requests; test different parameter values; useful for testing vulnerabilities.</li>
+<li><strong>Intruder: automated attacks</strong> — Automates customized attacks; can test vulnerabilities such as SQL injection and XSS. Attack types listed: Sniper, Battering Ram, Pitchfork, Cluster Bomb.</li>
+<li><strong>Sequencer: analyzing session tokens</strong> — Tests token randomness; helps identify predictable session tokens and helps prevent session hijacking.</li>
+</ul>
+<h4>Practice environments</h4>
+<ul>
+<li><strong>Damn Vulnerable Web Application (DVWA)</strong> — Intentionally vulnerable PHP/MySQL web application.</li>
+<li>Used for legal security practice and learning.</li>
+</ul>
+<h4>Related terms</h4>
+<ul>
+<li><a href="#web-app-security">Web Application Security</a> — context for web testing.</li>
+<li><a href="#injection">Injection Vulnerabilities</a> — SQL injection and command injection topics.</li>
+</ul></div></article><article class="entry glass" id="emerging-technologies" data-searchable data-cat="it"><h3 class="entry-title">Emerging Technologies</h3><div class="note"><p class="status">Draft overview written to fill this entry. Review and replace it with your own notes before publishing.</p><p>Emerging technologies are newer developments that may change how systems are built and used, such as cloud-native development, artificial intelligence, edge computing and quantum computing. For each one, the useful questions are what problem it solves and what new risks it brings.</p></div></article><article class="entry glass" id="term-index" data-searchable data-cat="it"><h3 class="entry-title">Mapped Term Index</h3><div class="note"><p>Use this alphabetical/topic-based map to move from a term to the note page where it is covered. Links open local Markdown files within this folder.</p>
+<h4>A–C</h4>
+<ul>
+<li><strong>AES</strong> → <a href="#cryptography">Cryptography and Encryption</a></li>
+<li><strong>ARPANET</strong> → <a href="#web-app-security">Web Application Security</a></li>
+<li><strong>Assets</strong> → <a href="#cybersecurity">IT Security Foundations</a></li>
+<li><strong>Asymmetric encryption</strong> → <a href="#cryptography">Cryptography and Encryption</a></li>
+<li><strong>Authentication</strong> → <a href="#cryptography">Cryptography and Encryption</a></li>
+<li><strong>Availability</strong> → <a href="#cybersecurity">IT Security Foundations</a></li>
+<li><strong>Blue Team</strong> → <a href="#cybersecurity">IT Security Foundations</a></li>
+<li><strong>Burp Suite</strong> → <a href="#burp-suite">Burp Suite and Practice Environments</a></li>
+<li><strong>Certificate Authority (CA)</strong> → <a href="#cryptography">Cryptography and Encryption</a></li>
+<li><strong>CIA Triad</strong> → <a href="#cybersecurity">IT Security Foundations</a></li>
+<li><strong>Ciphertext</strong> → <a href="#cryptography">Cryptography and Encryption</a></li>
+<li><strong>Cloud Access Security Broker (CASB)</strong> → <a href="#cloud-computing">Cloud and Virtualization</a></li>
+<li><strong>Cloud deployment models</strong> → <a href="#cloud-computing">Cloud and Virtualization</a></li>
+<li><strong>Cloud storage</strong> → <a href="#cloud-computing">Cloud and Virtualization</a></li>
+<li><strong>Confidentiality</strong> → <a href="#cybersecurity">IT Security Foundations</a></li>
+<li><strong>Content Delivery Network (CDN)</strong> → <a href="#cloud-computing">Cloud and Virtualization</a></li>
+<li><strong>CWE-78 / OS command injection</strong> → <a href="#injection">Injection Vulnerabilities</a></li>
+<li><strong>CWE-89 / SQL injection</strong> → <a href="#injection">Injection Vulnerabilities</a></li>
+<li><strong>Cybersecurity</strong> → <a href="#cybersecurity">IT Security Foundations</a></li>
+</ul>
+<h4>D–H</h4>
+<ul>
+<li><strong>DES / 3DES</strong> → <a href="#cryptography">Cryptography and Encryption</a></li>
+<li><strong>Digital certificate / X.509</strong> → <a href="#cryptography">Cryptography and Encryption</a></li>
+<li><strong>Digital signatures</strong> → <a href="#cybersecurity">IT Security Foundations</a> and <a href="#cryptography">Cryptography and Encryption</a></li>
+<li><strong>Diffie-Hellman</strong> → <a href="#cryptography">Cryptography and Encryption</a></li>
+<li><strong>Drive-by compromise</strong> → <a href="#cybersecurity">IT Security Foundations</a></li>
+<li><strong>DVWA</strong> → <a href="#burp-suite">Burp Suite and Practice Environments</a></li>
+<li><strong>ECDSA</strong> → <a href="#cryptography">Cryptography and Encryption</a></li>
+<li><strong>Encryption</strong> → <a href="#cryptography">Cryptography and Encryption</a></li>
+<li><strong>End-to-end encryption</strong> → <a href="#cryptography">Cryptography and Encryption</a></li>
+<li><strong>File integrity monitoring</strong> → <a href="#cybersecurity">IT Security Foundations</a></li>
+<li><strong>File synchronization</strong> → <a href="#cloud-computing">Cloud and Virtualization</a></li>
+<li><strong>Hash functions / SHA-256 / hashing</strong> → <a href="#cryptography">Cryptography and Encryption</a></li>
+<li><strong>HTTP / HTTPS / URL</strong> → <a href="#web-app-security">Web Application Security</a></li>
+<li><strong>Hypervisors</strong> → <a href="#cloud-computing">Cloud and Virtualization</a></li>
+</ul>
+<h4>I–M</h4>
+<ul>
+<li><strong>IAM / MFA / least privilege</strong> → <a href="#cybersecurity">IT Security Foundations</a></li>
+<li><strong>IDEA</strong> → <a href="#cryptography">Cryptography and Encryption</a></li>
+<li><strong>Infostealer malware</strong> → <a href="#cybersecurity">IT Security Foundations</a></li>
+<li><strong>Integrity</strong> → <a href="#cybersecurity">IT Security Foundations</a></li>
+<li><strong>Intruder / Repeater / Proxy / Scanner / Sequencer</strong> → <a href="#burp-suite">Burp Suite and Practice Environments</a></li>
+<li><strong>Malvertising</strong> → <a href="#cybersecurity">IT Security Foundations</a></li>
+<li><strong>Malware-as-a-Service (MaaS)</strong> → <a href="#cybersecurity">IT Security Foundations</a></li>
+<li><strong>MITRE ATT&amp;CK</strong> → <a href="#cybersecurity">IT Security Foundations</a></li>
+<li><strong>Multitenancy / single tenancy</strong> → <a href="#cloud-computing">Cloud and Virtualization</a></li>
+</ul>
+<h4>N–R</h4>
+<ul>
+<li><strong>Non-repudiation</strong> → <a href="#cryptography">Cryptography and Encryption</a></li>
+<li><strong>OWASP / OWASP Top 10</strong> → <a href="#web-app-security">Web Application Security</a></li>
+<li><strong>Penetration testing</strong> → <a href="#cybersecurity">IT Security Foundations</a></li>
+<li><strong>Phishing</strong> → <a href="#cybersecurity">IT Security Foundations</a></li>
+<li><strong>Private / public / hybrid / community cloud</strong> → <a href="#cloud-computing">Cloud and Virtualization</a></li>
+<li><strong>Red Team</strong> → <a href="#cybersecurity">IT Security Foundations</a></li>
+<li><strong>Risk</strong> → <a href="#cybersecurity">IT Security Foundations</a></li>
+<li><strong>RSA / DSA</strong> → <a href="#cryptography">Cryptography and Encryption</a></li>
+</ul>
+<h4>S–Z</h4>
+<ul>
+<li><strong>Security Operations Center (SOC)</strong> → <a href="#cybersecurity">IT Security Foundations</a></li>
+<li><strong>SQL / SQL injection</strong> → <a href="#injection">Injection Vulnerabilities</a></li>
+<li><strong>Symmetric encryption</strong> → <a href="#cryptography">Cryptography and Encryption</a></li>
+<li><strong>Threats / threat frameworks</strong> → <a href="#cybersecurity">IT Security Foundations</a></li>
+<li><strong>Transport encryption / TLS</strong> → <a href="#cryptography">Cryptography and Encryption</a></li>
+<li><strong>Vulnerability scanning</strong> → <a href="#cybersecurity">IT Security Foundations</a></li>
+<li><strong>Vulnerabilities</strong> → <a href="#cybersecurity">IT Security Foundations</a></li>
+<li><strong>World Wide Web</strong> → <a href="#web-app-security">Web Application Security</a></li>
+</ul>
+<h4>Return to the entry point</h4>
+<p><a href="#entries">START HERE</a></p></div></article></div></div></div>
+    </section>
+
+  </main>
+<script>
+(function () {
+  var list = document.querySelector(".entry-list");
+  var links = [].slice.call(document.querySelectorAll(".pks-guide a[data-target]"));
+  var byId = {};
+  links.forEach(function (a) { byId[a.dataset.target] = a; });
+  var entries = [].slice.call(document.querySelectorAll("article.entry[id]"));
+
+  function syncHidden() {
+    entries.forEach(function (e) { var a = byId[e.id]; if (a) a.hidden = e.hidden; });
+  }
+  if (list) new MutationObserver(syncHidden).observe(list, { attributes: true, subtree: true, attributeFilter: ["hidden"] });
+  syncHidden();
+
+  function setActive(id) {
+    links.forEach(function (a) {
+      var on = a.dataset.target === id;
+      a.classList.toggle("is-active", on);
+      if (on) a.setAttribute("aria-current", "true"); else a.removeAttribute("aria-current");
+    });
+  }
+  var ticking = false;
+  function update() {
+    ticking = false;
+    var line = window.innerHeight * 0.35;
+    var current = null;
+    entries.forEach(function (e) {
+      if (e.hidden) return;
+      if (e.getBoundingClientRect().top <= line) current = e.id;
+    });
+    if (current) setActive(current);
+    else if (entries.length) {
+      var first = entries.filter(function (e) { return !e.hidden; })[0];
+      if (first) setActive(first.id);
+    }
+  }
+  function requestUpdate() {
+    if (!ticking) { ticking = true; requestAnimationFrame(update); }
+  }
+  window.addEventListener("scroll", requestUpdate, { passive: true });
+  window.addEventListener("resize", requestUpdate);
+  update();
+})();
+</script>
+</body>
+</html>
