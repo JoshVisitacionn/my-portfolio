@@ -12,8 +12,8 @@ document.documentElement.classList.add("js");
    message instead of linking to a made-up address.
    --------------------------------------------------------- */
 const SITE_CONFIG = {
-  pksPublicationUrl: "",   // e.g. "https://your-pks-site.example/"  → "View Publication Page" button
-  technicalHubUrl: "",     // e.g. "https://your-blog.example/"      → "Explore Technical Knowledge Hub" button
+  pksPublicationUrl: "pks-publication.html",   // e.g. "https://your-pks-site.example/"  → "View Publication Page" button
+  technicalHubUrl: "https://joshvisitacion-pks-publication-and.vercel.app/index.html#",     // e.g. "https://your-blog.example/"      → "Explore Technical Knowledge Hub" button
   email: "joshvisitacion3@gmail.com",               // e.g. "name@example.com"
   github: "",              // e.g. "https://github.com/your-username"
   linkedin: "",            // e.g. "https://www.linkedin.com/in/your-profile/"
